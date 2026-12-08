@@ -9,4 +9,4 @@ I'm passionate about computer networking and network protocols.
 * **[icmp-p2p](https://github.com/rfc792/icmp-p2p)**: A peer discovery, peer exchange, and signed message propagation protocol over ICMP.
 * **[icmp-nat-traversal](https://github.com/rfc792/icmp-nat-traversal)**: NAT traversal using ICMP Destination Unreachable packets.
 * **[lkm-outbound-filter](https://github.com/rfc792/lkm-outbound-filter)**: It works on the Linux Kernel, using Netfilter to filter outbound traffic.
-* **[nat-traversal](https://github.com/rfc792/nat-traversal)**: A NAT traversal toolkit implementing 7 methods using ICMP error packets and IPIP packet spoofing.
+* **[nat-traversal](https://github.com/rfc792/nat-traversal)**: Implements seven NAT traversal methods using ICMP errors, UDP spoofing, and ICMP Echo Reflection.
